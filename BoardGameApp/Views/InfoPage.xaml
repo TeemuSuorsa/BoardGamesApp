@@ -5,7 +5,9 @@
              Title="Tietoja">
     <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
         <Label Text="Lautapelikokoelma" FontSize="22" FontAttributes="Bold" HorizontalOptions="Center"/>
-        <Label Text="Sovellus tehty Mobiiliohjelmointikurssin tehtävänä" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+        <Label Text="Sovellukseen voit tallentaa omia lautapelejäsi ja antaa niille arvosanan" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+        <Label Text="Sovellus tehty osana Mobiiliohjelmointi kurssia" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
         <Label Text="Tekijä: Teemu Suorsa" HorizontalOptions="Center"/>
+        <Label Text="2025" HorizontalOptions="Center"/>
     </VerticalStackLayout>
 </ContentPage>
