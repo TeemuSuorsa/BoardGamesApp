@@ -9,8 +9,8 @@
              BackgroundColor="#F0F0F0">
 
     <ContentPage.ToolbarItems>
-        <ToolbarItem Text="Info sivu" Command="{Binding GoToAboutCommand}" />
-        <ToolbarItem Text="Lisää peli" Command="{Binding GoToAddCommand}" />
+        <ToolbarItem Text="Tietoja sovelluksesta" Command="{Binding GoToAboutCommand}" Order="Secondary" />
+        <ToolbarItem Text="Lisää peli" Command="{Binding GoToAddCommand}" Order="Secondary" />
     </ContentPage.ToolbarItems>
 
     <Grid RowDefinitions="Auto,*">
