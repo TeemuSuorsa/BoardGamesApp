@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BoardGameApp.Views.AddGamePage"
+             Title="{Binding Name}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Lisää kuva pelille"
+                 FontAttributes="Bold"
+                 FontSize="18"/>
+            
+            <Entry Placeholder="Kuvan URL (https://...)"
+                    Text="{Binding ImageUrl}"
+                    Keyboard="Url"/>
+
+            <Label Text="Pelin tiedot"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
+
+            <!-- Nimi -->
+            <Entry Placeholder="Pelin nimi"
+                   Text="{Binding Name}"/>
+
+            <!-- Julkaisija -->
+            <Entry Placeholder="Julkaisija"
+                   Text="{Binding Designer}"/>
+
+            <!-- Pelaajamäärä -->
+            <Entry Placeholder="Pelaajamäärä (esim. 2–4)"
+                   Text="{Binding PlayerCount}"/>
+
+            <!-- Arvosana -->
+            <Label Text="Arvosana (1–5)" />
+            <Slider Minimum="1"
+                    Maximum="5"
+                    Value="{Binding Rating}" />
+            <Label Text="{Binding Rating, StringFormat='Arvosana: {0}/5'}"
+                   HorizontalOptions="Center"/>
+
+            <!-- Vaikeustaso -->
+            <Label Text="Monimutkaisuus (1–5)" />
+            <Slider Minimum="1"
+                    Maximum="5"
+                    Value="{Binding Complexity}" />
+            <Label Text="{Binding Complexity, StringFormat='Monimutkaisuus: {0}/5'}"
+                   HorizontalOptions="Center"/>
+
+            <!-- Tallenna -->
+            <Button Text="Tallenna peli"
+                    Command="{Binding SaveCommand}"
+                    BackgroundColor="#2C3E50"
+                    TextColor="White"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

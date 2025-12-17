@@ -1,0 +1,29 @@
+﻿[
+	{
+		"Id": "1",
+		"Name": "Catan",
+		"Publisher": "Kosmos",
+		"PlayerCount": "3-4",
+		"Complexity": 2,
+		"Rating": 4,
+		"ImageUrl": "www.esimerkki.fi"
+	},
+	{
+		"Id": "2",
+		"Name": "Ticket to Ride",
+		"Publisher": "Days of Wonder",
+		"PlayerCount": "2-5",
+		"Complexity": 2,
+		"Rating": 5,
+		"ImageUrl": "www.esimerkki.fi"
+	},
+	{
+		"Id": "3",
+		"Name": "Carcassonne",
+		"Publisher": "Hans im Glück",
+		"PlayerCount": "2-5",
+		"Complexity": 2,
+		"Rating": 4,
+		"ImageUrl": "www.esimerkki.fi"
+	}
+]

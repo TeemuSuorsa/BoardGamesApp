@@ -1,0 +1,203 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BoardGameApp</name>
+    </assembly>
+    <members>
+        <member name="T:BoardGameApp.Models.BoardGame">
+            <inheritdoc/>
+        </member>
+        <member name="P:BoardGameApp.Models.BoardGame.IsExpanded">
+            <inheritdoc cref="F:BoardGameApp.Models.BoardGame.isExpanded"/>
+        </member>
+        <member name="T:BoardGameApp.ViewModels.AddGameViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.Name">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.AddGameViewModel.name"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.Designer">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.AddGameViewModel.designer"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.PlayerCount">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.AddGameViewModel.playerCount"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.Rating">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.AddGameViewModel.rating"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.Complexity">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.AddGameViewModel.complexity"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.PhotoPath">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.AddGameViewModel.photoPath"/>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.AddGameViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.AddGameViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.AddGameViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.AddGameViewModel.Save"/>.</summary>
+        </member>
+        <member name="T:BoardGameApp.ViewModels.BaseViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.BaseViewModel.IsBusy">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.BaseViewModel.isBusy"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.BaseViewModel.Title">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.BaseViewModel.title"/>
+        </member>
+        <member name="T:BoardGameApp.ViewModels.GamesListViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GamesListViewModel.Games">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.GamesListViewModel.games"/>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.GamesListViewModel.loadGamesCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.GamesListViewModel.LoadGamesCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GamesListViewModel.LoadGamesCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.GamesListViewModel.LoadGames"/>.</summary>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.GamesListViewModel.goToDetailsCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.GamesListViewModel.GoToDetailsCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GamesListViewModel.GoToDetailsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.GamesListViewModel.GoToDetails(BoardGameApp.Models.BoardGame)"/>.</summary>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.GamesListViewModel.goToAddCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.GamesListViewModel.GoToAddCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GamesListViewModel.GoToAddCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.GamesListViewModel.GoToAdd"/>.</summary>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.GamesListViewModel.goToAboutCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.GamesListViewModel.GoToAboutCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GamesListViewModel.GoToAboutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.GamesListViewModel.GoToAbout"/>.</summary>
+        </member>
+        <member name="T:BoardGameApp.ViewModels.GameDetailViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GameDetailViewModel.GameId">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.GameDetailViewModel.gameId"/>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GameDetailViewModel.Game">
+            <inheritdoc cref="F:BoardGameApp.ViewModels.GameDetailViewModel.game"/>
+        </member>
+        <member name="M:BoardGameApp.ViewModels.GameDetailViewModel.OnGameIdChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:BoardGameApp.ViewModels.GameDetailViewModel.GameId"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:BoardGameApp.ViewModels.GameDetailViewModel.GameId"/> is changed.</remarks>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.GameDetailViewModel.loadGameCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.GameDetailViewModel.LoadGameCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GameDetailViewModel.LoadGameCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.GameDetailViewModel.LoadGame"/>.</summary>
+        </member>
+        <member name="F:BoardGameApp.ViewModels.GameDetailViewModel.deleteGameCommand">
+            <summary>The backing field for <see cref="P:BoardGameApp.ViewModels.GameDetailViewModel.DeleteGameCommand"/>.</summary>
+        </member>
+        <member name="P:BoardGameApp.ViewModels.GameDetailViewModel.DeleteGameCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BoardGameApp.ViewModels.GameDetailViewModel.DeleteGame"/>.</summary>
+        </member>
+        <member name="T:BoardGameApp.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsExpanded">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsExpanded" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Designer">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Designer" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PlayerCount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PlayerCount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Rating">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Rating" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Complexity">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Complexity" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PhotoPath">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PhotoPath" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Title">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Title" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Games">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Games" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.GameId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "GameId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Game">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Game" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsExpanded">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsExpanded" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Designer">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Designer" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PlayerCount">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PlayerCount" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Rating">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Rating" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Complexity">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Complexity" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PhotoPath">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PhotoPath" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Title">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Title" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Games">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Games" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.GameId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "GameId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Game">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Game" generated properties.</summary>
+        </member>
+    </members>
+</doc>

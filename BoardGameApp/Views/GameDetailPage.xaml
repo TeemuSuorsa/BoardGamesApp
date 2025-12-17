@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BoardGameApp.Views.GameDetailPage"
+             Title="{Binding Game.Name}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            
+            <Frame CornerRadius="10"
+                   Padding="0"
+                   IsClippedToBounds="True">
+                <Image Source="{Binding Game.ImageUrl}"
+                       HeightRequest="300"
+                       Aspect="AspectFill"/>
+            </Frame>
+
+        
+            <Label Text="{Binding Game.Name}"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+           
+            <Label Text="{Binding Game.Designer}"
+                   FontSize="20"
+                   TextColor="Gray"
+                   HorizontalOptions="Center"/>
+
+          
+            <Grid ColumnDefinitions="*,*,*"
+                  Margin="0,10">
+
+                <VerticalStackLayout Grid.Column="0"
+                                     HorizontalOptions="Center">
+                    <Label Text="Pelaajaa" FontSize="14" FontAttributes="Bold"/>
+                    <Label Text="{Binding Game.PlayerCount}" FontSize="25" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="1"
+                                     HorizontalOptions="Center">
+                    <Label Text="Tähteä" FontSize="14" FontAttributes="Bold"/>
+                    <Label Text="{Binding Game.Rating}" FontSize="25" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="2"
+                                     HorizontalOptions="Center">
+                    <Label Text="Monimutkaisuus" FontSize="14" FontAttributes="Bold"/>
+                    <Label Text="{Binding Game.Complexity}" FontSize="25" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+            </Grid>
+
+           
+            <Button Text="Poista kokoelmasta"
+                    Command="{Binding DeleteGameCommand}"
+                    BackgroundColor="Red"
+                    Margin="100,100,100,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

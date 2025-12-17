@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\gameslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\gameslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\gamedetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\gamedetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\addgamepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\addgamepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\addgamepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\addgamepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\models\\boardgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\models\\boardgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\gamedetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\gamedetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\gameslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\gameslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\infopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\infopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\views\\infopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\views\\infopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\viewmodels\\addboardgameviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\viewmodels\\addboardgameviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\viewmodels\\boardgameslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\viewmodels\\boardgameslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\viewmodels\\gamedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\viewmodels\\gamedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\services\\boardgameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\services\\boardgameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\services\\localstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\services\\localstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\services\\iboardgameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\services\\iboardgameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\resources\\raw\\bordgames.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\resources\\raw\\bordgames.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|c:\\users\\teemu\\documents\\uytdfje\\boardgameapp\\boardgameapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F953EF32-98E9-4002-AC1B-7417D4E2EC32}|BoardGameApp\\BoardGameApp.csproj|solutionrelative:boardgameapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddGamePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\AddGamePage.xaml.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\AddGamePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\AddGamePage.xaml.cs",
+              "RelativeToolTip": "BoardGameApp\\Views\\AddGamePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:07:25.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GameDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\GameDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GameDetailPage.xaml.cs",
+              "RelativeToolTip": "BoardGameApp\\Views\\GameDetailPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:07:20.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GamesListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GamesListPage.xaml.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\GamesListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GamesListPage.xaml.cs",
+              "RelativeToolTip": "BoardGameApp\\Views\\GamesListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:01:51.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "BoardGameApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\AppShell.xaml",
+              "RelativeToolTip": "BoardGameApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T11:02:51.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InfoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\InfoPage.xaml.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\InfoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\InfoPage.xaml.cs",
+              "RelativeToolTip": "BoardGameApp\\Views\\InfoPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:20:16.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\GlobalXmlns.cs",
+              "RelativeToolTip": "BoardGameApp\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:20:14.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "BoardGameApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\MainPage.xaml",
+              "RelativeToolTip": "BoardGameApp\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T10:19:59.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\MauiProgram.cs",
+              "RelativeToolTip": "BoardGameApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:19:32.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GameDetailPage.xaml",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\GameDetailPage.xaml",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GameDetailPage.xaml",
+              "RelativeToolTip": "BoardGameApp\\Views\\GameDetailPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T10:13:19.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GameDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\GameDetailViewModel.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\ViewModels\\GameDetailViewModel.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\GameDetailViewModel.cs",
+              "RelativeToolTip": "BoardGameApp\\ViewModels\\GameDetailViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:57:36.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BoardGamesListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\BoardGamesListViewModel.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\ViewModels\\BoardGamesListViewModel.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\BoardGamesListViewModel.cs",
+              "RelativeToolTip": "BoardGameApp\\ViewModels\\BoardGamesListViewModel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:56:20.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "BoardGameApp\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:56:17.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddBoardGameViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\AddBoardGameViewModel.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\ViewModels\\AddBoardGameViewModel.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\ViewModels\\AddBoardGameViewModel.cs",
+              "RelativeToolTip": "BoardGameApp\\ViewModels\\AddBoardGameViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:55:14.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LocalStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Services\\LocalStorageService.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Services\\LocalStorageService.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Services\\LocalStorageService.cs",
+              "RelativeToolTip": "BoardGameApp\\Services\\LocalStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:55:02.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IBoardGameService.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Services\\IBoardGameService.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Services\\IBoardGameService.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Services\\IBoardGameService.cs",
+              "RelativeToolTip": "BoardGameApp\\Services\\IBoardGameService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:54:59.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BoardGameService.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Services\\BoardGameService.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Services\\BoardGameService.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Services\\BoardGameService.cs",
+              "RelativeToolTip": "BoardGameApp\\Services\\BoardGameService.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAwwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:54:48.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "bordgames.json",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Resources\\Raw\\bordgames.json",
+              "RelativeDocumentMoniker": "BoardGameApp\\Resources\\Raw\\bordgames.json",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Resources\\Raw\\bordgames.json",
+              "RelativeToolTip": "BoardGameApp\\Resources\\Raw\\bordgames.json",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAD8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T09:54:00.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InfoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\InfoPage.xaml",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\InfoPage.xaml",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\InfoPage.xaml",
+              "RelativeToolTip": "BoardGameApp\\Views\\InfoPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T09:52:56.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BoardGame.cs",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Models\\BoardGame.cs",
+              "RelativeDocumentMoniker": "BoardGameApp\\Models\\BoardGame.cs",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Models\\BoardGame.cs",
+              "RelativeToolTip": "BoardGameApp\\Models\\BoardGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:44:36.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddGamePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\AddGamePage.xaml",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\AddGamePage.xaml",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\AddGamePage.xaml",
+              "RelativeToolTip": "BoardGameApp\\Views\\AddGamePage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T09:44:10.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GamesListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GamesListPage.xaml",
+              "RelativeDocumentMoniker": "BoardGameApp\\Views\\GamesListPage.xaml",
+              "ToolTip": "C:\\Users\\Teemu\\Documents\\uytdfje\\BoardGameApp\\BoardGameApp\\Views\\GamesListPage.xaml",
+              "RelativeToolTip": "BoardGameApp\\Views\\GamesListPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T09:44:06.012Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

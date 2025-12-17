@@ -1,0 +1,66 @@
+﻿[
+	{
+		"Id": "1",
+		"Name": "Terraforming Mars",
+		"Designer": "Jacob Fryxelius",
+		"PlayerCount": "1-5",
+		"Complexity": 3,
+		"Rating": 5,
+		"ImageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f0/Terraforming_Mars_board_game_box_cover.jpg"
+	},
+	{
+		"Id": "2",
+		"Name": "Ticket to Ride",
+		"Designer": "Alan R. Moon",
+		"PlayerCount": "2-5",
+		"Complexity": 1,
+		"Rating": 4,
+		"ImageUrl": "https://cdn.verk.net/kuvastin/w:1125/h:703/rt:fit/q:80/ex:1/sh:0.5/plain/images/24/2_382424-1490x1570.jpeg"
+	},
+	{
+		"Id": "3",
+		"Name": "Räävelin Rohtotohtorit",
+		"Designer": "Wolfgang Warsch",
+		"PlayerCount": "1-4",
+		"Complexity": 2,
+		"Rating": 4,
+		"ImageUrl": "https://www.lautapelit.fi/tuotekuvat/1200x1200/R%C3%A4%C3%A4velin%20Rohtotohtorit%203D%20web.jpg"
+	},
+	{
+		"Id": "4",
+		"Name": "Catan",
+		"Designer": "Klaus Teuber",
+		"PlayerCount": "3-4",
+		"Complexity": 2,
+		"Rating": 4,
+		"ImageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a3/Catan-2015-boxart.jpg"
+	},
+	{
+		"Id": "5",
+		"Name": "Carcassonne",
+		"Designer": "Klaus-Jürgen Wrede",
+		"PlayerCount": "2-5",
+		"Complexity": 1,
+		"Rating": 4,
+		"ImageUrl": "https://www.lautapeliopas.fi/wp-content/uploads/2008/12/carcassonne-2021.jpg"
+	},
+	{
+		"Id": "6",
+		"Name": "7 Wonders",
+		"Designer": "Antoine Bauza",
+		"PlayerCount": "2-7",
+		"Complexity": 2,
+		"Rating": 4,
+		"ImageUrl": "https://www.lautapeliopas.fi/wp-content/uploads/2020/09/7wonders-2nd.jpg"
+	},
+	{
+		"Id": "7",
+		"Name": "Pandemic",
+		"Designer": "Matt Leacock",
+		"PlayerCount": "2-4",
+		"Complexity": 2,
+		"Rating": 5,
+		"ImageUrl": "https://upload.wikimedia.org/wikipedia/en/3/36/Pandemic_game.jpg"
+	}
+	
+]

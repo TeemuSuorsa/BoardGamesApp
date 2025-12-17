@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:BoardGameApp.ViewModels"
+             xmlns:models="clr-namespace:BoardGameApp.Models"
+             x:Class="BoardGameApp.Views.GamesListPage"
+           
+             Title="Lautapelikokoelma App"
+             BackgroundColor="#F0F0F0">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Info sivu" Command="{Binding GoToAboutCommand}" />
+        <ToolbarItem Text="Lisää peli" Command="{Binding GoToAddCommand}" />
+    </ContentPage.ToolbarItems>
+
+    <Grid RowDefinitions="Auto,*">
+        <Border BackgroundColor="#BDC3C7" Padding="5" StrokeShape="RoundRectangle 15,15,15,15">
+            <Label Text="Kokoelma" TextColor="Black" FontSize="20" FontAttributes="Bold" HorizontalOptions="Center"/>
+        </Border>
+
+        <RefreshView Grid.Row="1" Command="{Binding LoadGamesCommand}" IsRefreshing="{Binding IsBusy}">
+            <CollectionView ItemsSource="{Binding Games}" 
+                            SelectionMode="None"
+                            Margin="5">
+
+                <CollectionView.ItemsLayout>
+                    <GridItemsLayout Orientation="Vertical" Span="2" HorizontalItemSpacing="10" VerticalItemSpacing="10" />
+                </CollectionView.ItemsLayout>
+
+                <CollectionView.EmptyView>
+                    <Label Text="Ei pelejä. Lisää uusi!" HorizontalOptions="Center" VerticalOptions="Center"/>
+                </CollectionView.EmptyView>
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:BoardGame">
+
+                        <Border StrokeShape="RoundRectangle 10" 
+                                StrokeThickness="0" 
+                                BackgroundColor="White"
+                                HeightRequest="220">
+
+                            <Border.Shadow>
+                                <Shadow Brush="Black" Offset="2,2" Radius="5" Opacity="0.1"/>
+                            </Border.Shadow>
+
+                            <Grid RowDefinitions="*, Auto">
+
+                                <Image Grid.Row="0" 
+                                       Source="{Binding ImageUrl}" 
+                                       Aspect="AspectFill"
+                                       HorizontalOptions="Fill"
+                                       VerticalOptions="Fill"/>
+
+                                <Label Grid.Row="1" 
+                                       Text="{Binding Name}" 
+                                       TextColor="#2C3E50"
+                                       FontSize="16" 
+                                       FontAttributes="Bold"
+                                       HorizontalOptions="Center"
+                                       HorizontalTextAlignment="Center"
+                                       Padding="10"
+                                       MaxLines="2"
+                                       LineBreakMode="TailTruncation"/>
+
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer 
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:GamesListViewModel}}, Path=GoToDetailsCommand}" 
+                                        CommandParameter="{Binding .}"/>
+                                </Grid.GestureRecognizers>
+                            </Grid>
+                        </Border>
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </RefreshView>
+    </Grid>
+</ContentPage>
